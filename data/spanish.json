@@ -1,0 +1,153 @@
+{
+  "language": "Hiszpański",
+  "lessons": [
+    {
+      "id": 1,
+      "name": "Nowa lekcja - Tłumaczenia",
+      "category": "new",
+      "type": "translation",
+      "difficulty": "easy",
+      "nextLessonId": 3,
+      "flashcards": [
+        {
+          "id": 1,
+          "polish": "dom",
+          "foreign": "casa",
+          "example": "Vivo en una casa grande."
+        },
+        {
+          "id": 2,
+          "polish": "kot",
+          "foreign": "gato",
+          "example": "El gato está durmiendo."
+        },
+        {
+          "id": 3,
+          "polish": "książka",
+          "foreign": "libro",
+          "example": "Estoy leyendo un libro."
+        },
+        {
+          "id": 4,
+          "polish": "woda",
+          "foreign": "agua",
+          "example": "Bebo agua todos los días."
+        },
+        {
+          "id": 5,
+          "polish": "dzień dobry",
+          "foreign": "buenos días",
+          "example": "¡Buenos días! ¿Cómo estás?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Nowa lekcja - Proste zwroty",
+      "category": "new",
+      "type": "phrases",
+      "difficulty": "easy",
+      "nextLessonId": 4,
+      "flashcards": [
+        {
+          "id": 6,
+          "polish": "Jak się masz?",
+          "foreign": "¿Cómo estás?",
+          "example": "¡Hola Juan! ¿Cómo estás?"
+        },
+        {
+          "id": 7,
+          "polish": "Dziękuję",
+          "foreign": "Gracias",
+          "example": "Gracias por tu ayuda."
+        },
+        {
+          "id": 8,
+          "polish": "Proszę",
+          "foreign": "Por favor",
+          "example": "¿Puedo tomar agua, por favor?"
+        },
+        {
+          "id": 9,
+          "polish": "Do widzenia",
+          "foreign": "Adiós",
+          "example": "¡Adiós! Hasta mañana."
+        },
+        {
+          "id": 10,
+          "polish": "Przepraszam",
+          "foreign": "Lo siento",
+          "example": "Lo siento por llegar tarde."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Powtórka z poprzednich - Tłumaczenia",
+      "category": "review",
+      "type": "translation",
+      "difficulty": "medium",
+      "nextLessonId": null,
+      "flashcards": [
+        {
+          "id": 1,
+          "polish": "dom",
+          "foreign": "casa",
+          "example": "Vivo en una casa grande."
+        },
+        {
+          "id": 3,
+          "polish": "książka",
+          "foreign": "libro",
+          "example": "Estoy leyendo un libro."
+        },
+        {
+          "id": 4,
+          "polish": "woda",
+          "foreign": "agua",
+          "example": "Bebo agua todos los días."
+        },
+        {
+          "id": 11,
+          "polish": "samochód",
+          "foreign": "coche",
+          "example": "Conduzco mi coche al trabajo."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Powtórka z poprzednich - Proste zwroty",
+      "category": "review",
+      "type": "phrases",
+      "difficulty": "medium",
+      "nextLessonId": null,
+      "flashcards": [
+        {
+          "id": 6,
+          "polish": "Jak się masz?",
+          "foreign": "¿Cómo estás?",
+          "example": "¡Hola Juan! ¿Cómo estás?"
+        },
+        {
+          "id": 7,
+          "polish": "Dziękuję",
+          "foreign": "Gracias",
+          "example": "Gracias por tu ayuda."
+        },
+        {
+          "id": 9,
+          "polish": "Do widzenia",
+          "foreign": "Adiós",
+          "example": "¡Adiós! Hasta mañana."
+        },
+        {
+          "id": 12,
+          "polish": "Miłego dnia",
+          "foreign": "Que tengas un buen día",
+          "example": "¡Que tengas un buen día! Hasta pronto."
+        }
+      ]
+    }
+  ]
+}

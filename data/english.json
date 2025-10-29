@@ -1,0 +1,153 @@
+{
+  "language": "Angielski",
+  "lessons": [
+    {
+      "id": 1,
+      "name": "Nowa lekcja - Tłumaczenia",
+      "category": "new",
+      "type": "translation",
+      "difficulty": "easy",
+      "nextLessonId": 3,
+      "flashcards": [
+        {
+          "id": 1,
+          "polish": "dom",
+          "foreign": "house",
+          "example": "I live in a big house."
+        },
+        {
+          "id": 2,
+          "polish": "kot",
+          "foreign": "cat",
+          "example": "The cat is sleeping."
+        },
+        {
+          "id": 3,
+          "polish": "książka",
+          "foreign": "book",
+          "example": "I'm reading a book."
+        },
+        {
+          "id": 4,
+          "polish": "woda",
+          "foreign": "water",
+          "example": "I drink water every day."
+        },
+        {
+          "id": 5,
+          "polish": "dzień dobry",
+          "foreign": "good morning",
+          "example": "Good morning! How are you?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Nowa lekcja - Proste zwroty",
+      "category": "new",
+      "type": "phrases",
+      "difficulty": "easy",
+      "nextLessonId": 4,
+      "flashcards": [
+        {
+          "id": 6,
+          "polish": "Jak się masz?",
+          "foreign": "How are you?",
+          "example": "Hi John! How are you?"
+        },
+        {
+          "id": 7,
+          "polish": "Dziękuję",
+          "foreign": "Thank you",
+          "example": "Thank you for your help."
+        },
+        {
+          "id": 8,
+          "polish": "Proszę",
+          "foreign": "Please",
+          "example": "Can I have water, please?"
+        },
+        {
+          "id": 9,
+          "polish": "Do widzenia",
+          "foreign": "Goodbye",
+          "example": "Goodbye! See you tomorrow."
+        },
+        {
+          "id": 10,
+          "polish": "Przepraszam",
+          "foreign": "Sorry",
+          "example": "I'm sorry for being late."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Powtórka z poprzednich - Tłumaczenia",
+      "category": "review",
+      "type": "translation",
+      "difficulty": "medium",
+      "nextLessonId": null,
+      "flashcards": [
+        {
+          "id": 1,
+          "polish": "dom",
+          "foreign": "house",
+          "example": "I live in a big house."
+        },
+        {
+          "id": 3,
+          "polish": "książka",
+          "foreign": "book",
+          "example": "I'm reading a book."
+        },
+        {
+          "id": 4,
+          "polish": "woda",
+          "foreign": "water",
+          "example": "I drink water every day."
+        },
+        {
+          "id": 11,
+          "polish": "samochód",
+          "foreign": "car",
+          "example": "I drive my car to work."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Powtórka z poprzednich - Proste zwroty",
+      "category": "review",
+      "type": "phrases",
+      "difficulty": "medium",
+      "nextLessonId": null,
+      "flashcards": [
+        {
+          "id": 6,
+          "polish": "Jak się masz?",
+          "foreign": "How are you?",
+          "example": "Hi John! How are you?"
+        },
+        {
+          "id": 7,
+          "polish": "Dziękuję",
+          "foreign": "Thank you",
+          "example": "Thank you for your help."
+        },
+        {
+          "id": 9,
+          "polish": "Do widzenia",
+          "foreign": "Goodbye",
+          "example": "Goodbye! See you tomorrow."
+        },
+        {
+          "id": 12,
+          "polish": "Miłego dnia",
+          "foreign": "Have a nice day",
+          "example": "Have a nice day! See you soon."
+        }
+      ]
+    }
+  ]
+}
